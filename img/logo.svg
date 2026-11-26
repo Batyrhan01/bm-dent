@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 80" role="img" aria-label="BM Dent">
+<defs><clipPath id="t"><path d="M20 8C8 10 4 24 6 38C8 52 16 60 20 74C22 84 26 94 32 94C38 94 38 82 42 70C44 62 47 58 50 58C53 58 56 62 58 70C62 82 62 94 68 94C74 94 78 84 80 74C84 60 92 52 94 38C96 24 92 10 80 8C70 6 60 12 50 14C40 12 30 6 20 8Z"/></clipPath></defs>
+<g fill="none" stroke="#0b7d43" stroke-width="9" stroke-linejoin="miter" stroke-miterlimit="1.5" stroke-linecap="square">
+<path d="M10 20V60M10 20H24A10 10 0 0 1 24 40H10M10 40H26A10 10 0 0 1 26 60H10"/>
+<path d="M50 60V21L64 46L78 21V60"/>
+<g transform="translate(10 0)"><path d="M144 20H156A18 20 0 0 1 156 60H144Z"/>
+<path d="M214 20H190V60H214M190 40H210"/>
+<path d="M226 60V20L252 60V20"/>
+<path d="M262 20H292M277 20V60"/></g>
+</g>
+<g transform="translate(91 11) scale(.5)"><g clip-path="url(#t)"><rect width="100" height="100" fill="#0b7d43"/><g fill="none" stroke="#fff" stroke-width="7.5"><path d="M-4 44C28 34 60 22 104 2"/><path d="M-4 70C32 56 64 44 104 26"/><path d="M20 98C46 80 72 66 104 54"/></g></g></g>
+</svg>
